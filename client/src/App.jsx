@@ -1,4 +1,5 @@
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import { Analytics } from '@vercel/analytics/react';
 import { ThemeProvider } from './context/ThemeContext';
 import Navbar from './components/layout/Navbar';
 import DashboardLayout from './components/layout/DashboardLayout';
@@ -32,6 +33,7 @@ export default function App() {
             CivicLens · AI-powered civic complaint triage · {new Date().getFullYear()}
           </footer>
         </div>
+        <Analytics />
       </BrowserRouter>
     </ThemeProvider>
   );
